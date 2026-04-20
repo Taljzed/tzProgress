@@ -1,0 +1,63 @@
+#
+# Package only files
+#
+
+# Compiled Bytecode, precompiled output and assembly
+*.amx
+*.lst
+*.asm
+
+# Vendor directory for dependencies
+dependencies/
+
+# Dependency versions lockfile
+pawn.lock
+
+#
+# Server/gamemode related files
+#
+
+server.cfg
+sampctl_build_file.inc
+
+# Plugins directory
+plugins/
+
+# binaries
+*.exe
+*.dll
+*.so
+announce
+samp03svr
+samp-npc
+
+# logs
+logs/
+server_log.txt
+crashinfo.txt
+log.txt
+
+# Ban list
+samp.ban
+bans.json
+
+#
+# Server directories
+#
+
+components/
+filterscripts/
+gamemodes/
+models/
+npcmodes/
+scriptfiles/
+
+#
+# Common files
+#
+
+*.sublime-workspace
+.vscode/
+.editorconfig
+.gitattributes
+config.json

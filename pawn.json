@@ -1,0 +1,13 @@
+{
+	"user": "Taljzed",
+	"repo": "tzProgress",
+	"tag": "0.1.0",
+	"preset": "openmp",
+	"entry": "test.pwn",
+	"output": "test.amx",
+	"dependencies": [
+		"openmultiplayer/omp-stdlib",
+		"pawn-lang/samp-stdlib@open.mp",
+		"pawn-lang/pawn-stdlib@open.mp"
+	]
+}
